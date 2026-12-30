@@ -1,6 +1,6 @@
 {
   "version": "1.0.6",
-  "force": false,
+  "force": true,
   "Files": [
     "https://raw.githubusercontent.com/houceminfo-sys/SonicTv/main/SonicTV.exe",
     "https://raw.githubusercontent.com/houceminfo-sys/SonicTv/main/SonicTV.dll"
